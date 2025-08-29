@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <link rel="stylesheet" href="assets/bootstrapfiles/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/bootstrapfiles/css/bootstrap-utilities.min.css">
+    <link rel="stylesheet" href="assets/first-page.css">
+
+</head>
+<body>
+   <div class="container-flex">
+    <div class="row">
+        <div class="col-12 col-md-6 section2">
+            <img id="fsimg" src="assets/img/first-slide.jpg" alt="img">
+            <h1 id="text">TOP AUTHORS <br> COMMUNITY</h1>
+        </div>
+
+        <div class="col-12 col-md-6  section1">
+            <p>GOLDEN AUTHORS</p>
+            <button onclick="window.location.href='assets/pages/Sign-in-page.html'" id="login" type="button">Log In</button><br>
+            <button onclick="window.location.href='assets/pages/Create-Account.html'"  id="create" type="button">Create Account</button>
+        </div>
+    </div>
+    <div class="row">
+      <div class="col">
+      <footer>
+        All rights reserved &copy Golden Authors
+      </footer>
+      </div>
+    </div>
+   </div>
+
+
+
+
+
+
+
+
+
+  <script>
+  let index = 1;
+
+  setInterval(() => {
+  if (index === 1) {
+    document.getElementById("fsimg").src = "assets/img/second-slide.jpg";
+    document.getElementById("text").innerHTML="JOIN AND EXPLORE THE BOOKS WORLD";
+    index = 2;
+  } else if (index === 2) {
+    document.getElementById("fsimg").src = "assets/img/third-slide.jpg";
+    document.getElementById("text").innerHTML="JOIN A COMMUNITY OF LIKE MINDED INDIVIDUALS";
+    index = 3;
+  } else {
+    document.getElementById("fsimg").src = "assets/img/first-slide.jpg";
+    document.getElementById("text").innerHTML="TOP AUTHORS COMMUNITY"
+    index = 1;
+  }
+}, 2000); // Change every 2 seconds
+
+   
+   </script>
+
+
+
+    <script src="assets/bootstrapfiles/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/bootstrapfiles/js/bootstrap.min.js.map"></script>
+</body>
+</html>
